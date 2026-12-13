@@ -1,0 +1,13 @@
+profundidade,leitura,norm,parametros,pixels_preditos,pixels_medidos,pixels_totais,vazamento_fora_do_cone,predicao_exata
+1,point,none,618,9,9,1024,0,True
+2,point,none,2938,25,25,1024,0,True
+3,point,none,5258,49,49,1024,0,True
+4,point,none,7578,81,81,1024,0,True
+6,point,none,12218,169,169,1024,0,True
+8,point,none,16858,289,289,1024,0,True
+1,gap,none,618,1024,1024,1024,0,True
+2,gap,none,2938,1024,1024,1024,0,True
+3,gap,none,5258,1024,1024,1024,0,True
+4,gap,none,7578,1024,1024,1024,0,True
+6,gap,none,12218,1024,1024,1024,0,True
+8,gap,none,16858,1024,1024,1024,0,True

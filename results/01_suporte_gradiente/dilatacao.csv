@@ -1,0 +1,5 @@
+dilatacao,parametros,extensao,pixels_preditos,pixels_medidos,vazamento_fora_do_cone,predicao_exata
+1,7578,9,81,81,0,True
+2,7578,17,81,81,0,True
+3,7578,25,81,81,0,True
+4,7578,29,64,64,0,True

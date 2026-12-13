@@ -1,0 +1,7 @@
+profundidade,leitura,norm,parametros,pixels_preditos,pixels_medidos,pixels_totais,vazamento_fora_do_cone,predicao_exata,preserva_cota
+8,point,none,16858,289,289,1024,0,True,True
+8,point,batch,17114,289,1024,1024,735,False,False
+8,point,group,17114,289,1024,1024,735,False,False
+8,point,instance,17114,289,1024,1024,735,False,False
+8,point,layer_chw,279002,289,1024,1024,735,False,False
+8,point,layer_c,17114,289,289,1024,0,True,True
