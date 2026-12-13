@@ -1,0 +1,17 @@
+{
+  "dispositivo": "cpu",
+  "modelo": "ConvNet",
+  "ataque": "invertinggradients",
+  "restarts": 1,
+  "dataset": "CIFAR10",
+  "iteracoes": 4000,
+  "iteracoes_referencia": 24000,
+  "user_idx": 1,
+  "seed": 0,
+  "segundos": 597.1,
+  "segundos_por_iteracao": 0.1493,
+  "mse": 0.042796265333890915,
+  "psnr": 13.685941696166992,
+  "ssim": 0.4533361792564392,
+  "lpips": 0.18276359140872955
+}
