@@ -1,0 +1,14 @@
+{
+  "0.2": {
+    "limiar": 0.10731558738277829,
+    "fracao_dentro_nao_recuperada": 0.4209070796460177,
+    "fracao_fora_classificada_recuperada": 0.3325939915671117,
+    "erro_total": 0.7535010712131294
+  },
+  "0.0": {
+    "limiar": 0.08972214877855865,
+    "fracao_dentro_nao_recuperada": 0.08241150442477876,
+    "fracao_fora_classificada_recuperada": 0.038980147575544626,
+    "erro_total": 0.1213916520003234
+  }
+}

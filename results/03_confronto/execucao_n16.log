@@ -1,0 +1,218 @@
+/Users/ricardo/Documents/FACULDADE/2026.2/Deep Learning/projeto/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/Users/ricardo/Documents/FACULDADE/2026.2/Deep Learning/projeto/vendor/breaching/breaching/__init__.py:26: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with hydra.initialize(config_path="config/attack", version_base="1.1"):
+/Users/ricardo/Documents/FACULDADE/2026.2/Deep Learning/projeto/vendor/breaching/breaching/__init__.py:26: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with hydra.initialize(config_path="config/attack", version_base="1.1"):
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=1 amostra=0 dentro=0.1472 fora=0.2877
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=1 amostra=1 dentro=0.0452 fora=0.0805
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=1 amostra=2 dentro=0.0462 fora=0.3292
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=1 amostra=3 dentro=0.0371 fora=0.3149
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=1 amostra=4 dentro=0.0477 fora=0.1192
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=1 amostra=5 dentro=0.1136 fora=0.1087
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=1 amostra=6 dentro=0.1191 fora=0.1398
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=1 amostra=7 dentro=0.2378 fora=0.1622
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=1 amostra=8 dentro=0.0486 fora=0.2381
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=1 amostra=9 dentro=0.0535 fora=0.1614
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=1 amostra=10 dentro=0.0753 fora=0.1636
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=1 amostra=11 dentro=0.1110 fora=0.1924
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=1 amostra=12 dentro=0.0418 fora=0.2581
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=1 amostra=13 dentro=0.0479 fora=0.1289
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=1 amostra=14 dentro=0.0927 fora=0.2779
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=1 amostra=15 dentro=0.0304 fora=0.1990
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=2 amostra=0 dentro=0.1252 fora=0.2781
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=2 amostra=1 dentro=0.0648 fora=0.0752
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=2 amostra=2 dentro=0.1262 fora=0.2878
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=2 amostra=3 dentro=0.1364 fora=0.2082
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=2 amostra=4 dentro=0.1087 fora=0.1379
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=2 amostra=5 dentro=0.1159 fora=0.1048
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=2 amostra=6 dentro=0.0851 fora=0.1347
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=2 amostra=7 dentro=0.1904 fora=0.1655
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=2 amostra=8 dentro=0.0874 fora=0.2219
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=2 amostra=9 dentro=0.0614 fora=0.1307
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=2 amostra=10 dentro=0.1515 fora=0.1583
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=2 amostra=11 dentro=0.1024 fora=0.1789
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=2 amostra=12 dentro=0.0494 fora=0.2080
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=2 amostra=13 dentro=0.0923 fora=0.1220
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=2 amostra=14 dentro=0.1363 fora=0.2352
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=2 amostra=15 dentro=0.0723 fora=0.1707
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=4 amostra=0 dentro=0.2043 fora=0.2866
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=4 amostra=1 dentro=0.0605 fora=0.0660
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=4 amostra=2 dentro=0.1389 fora=0.1952
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=4 amostra=3 dentro=0.1117 fora=0.1511
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=4 amostra=4 dentro=0.1095 fora=0.1202
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=4 amostra=5 dentro=0.0749 fora=0.0970
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=4 amostra=6 dentro=0.1413 fora=0.1383
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=4 amostra=7 dentro=0.1377 fora=0.1609
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=4 amostra=8 dentro=0.1323 fora=0.1947
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=4 amostra=9 dentro=0.0432 fora=0.0611
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=4 amostra=10 dentro=0.1308 fora=0.1561
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=4 amostra=11 dentro=0.1599 fora=0.1945
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=4 amostra=12 dentro=0.0888 fora=0.1457
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=4 amostra=13 dentro=0.0732 fora=0.1038
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=4 amostra=14 dentro=0.2254 fora=0.2593
+Loading attack configuration optimization-invertinggradients.
+tv=0.2 d=4 amostra=15 dentro=0.1010 fora=0.1269
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=1 amostra=0 dentro=0.1219 fora=0.3019
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=1 amostra=1 dentro=0.0122 fora=0.2128
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=1 amostra=2 dentro=0.0062 fora=0.3264
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=1 amostra=3 dentro=0.0212 fora=0.2977
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=1 amostra=4 dentro=0.0129 fora=0.2246
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=1 amostra=5 dentro=0.0044 fora=0.2337
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=1 amostra=6 dentro=0.0518 fora=0.2363
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=1 amostra=7 dentro=0.2136 fora=0.2337
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=1 amostra=8 dentro=0.0055 fora=0.2851
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=1 amostra=9 dentro=0.0075 fora=0.2394
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=1 amostra=10 dentro=0.0201 fora=0.2417
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=1 amostra=11 dentro=0.0205 fora=0.2552
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=1 amostra=12 dentro=0.0122 fora=0.2875
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=1 amostra=13 dentro=0.0137 fora=0.2496
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=1 amostra=14 dentro=0.0005 fora=0.3132
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=1 amostra=15 dentro=0.0088 fora=0.2713
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=2 amostra=0 dentro=0.0276 fora=0.3030
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=2 amostra=1 dentro=0.0118 fora=0.2136
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=2 amostra=2 dentro=0.0001 fora=0.3217
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=2 amostra=3 dentro=0.0107 fora=0.2942
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=2 amostra=4 dentro=0.0184 fora=0.2252
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=2 amostra=5 dentro=0.0075 fora=0.2361
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=2 amostra=6 dentro=0.0002 fora=0.2389
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=2 amostra=7 dentro=0.0767 fora=0.2385
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=2 amostra=8 dentro=0.0002 fora=0.2870
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=2 amostra=9 dentro=0.0149 fora=0.2393
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=2 amostra=10 dentro=0.0042 fora=0.2417
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=2 amostra=11 dentro=0.0001 fora=0.2562
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=2 amostra=12 dentro=0.0137 fora=0.2824
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=2 amostra=13 dentro=0.0188 fora=0.2500
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=2 amostra=14 dentro=0.0230 fora=0.3139
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=2 amostra=15 dentro=0.0231 fora=0.2698
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=4 amostra=0 dentro=0.0087 fora=0.3029
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=4 amostra=1 dentro=0.0075 fora=0.2124
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=4 amostra=2 dentro=0.0193 fora=0.3145
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=4 amostra=3 dentro=0.0187 fora=0.2919
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=4 amostra=4 dentro=0.0245 fora=0.2219
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=4 amostra=5 dentro=0.0049 fora=0.2349
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=4 amostra=6 dentro=0.0169 fora=0.2330
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=4 amostra=7 dentro=0.0113 fora=0.2405
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=4 amostra=8 dentro=0.0239 fora=0.2836
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=4 amostra=9 dentro=0.0069 fora=0.2365
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=4 amostra=10 dentro=0.0001 fora=0.2392
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=4 amostra=11 dentro=0.0006 fora=0.2550
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=4 amostra=12 dentro=0.0452 fora=0.2820
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=4 amostra=13 dentro=0.0019 fora=0.2491
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=4 amostra=14 dentro=0.0001 fora=0.3092
+Loading attack configuration optimization-invertinggradients.
+tv=0.0 d=4 amostra=15 dentro=0.0100 fora=0.2638
+
+resumo (mediana sobre as amostras)
+   tv  dilat  extensao  no cone  erro dentro  erro fora   razao
+------------------------------------------------------------------
+  0.2      1         9       81       0.0511     0.1780     3.5
+  0.2      2        17       81       0.1056     0.1681     1.6
+  0.2      4        29       64       0.1212     0.1484     1.2
+  0.0      1         9       81       0.0126     0.2524    20.1
+  0.0      2        17       81       0.0127     0.2531    19.9
+  0.0      4        29       64       0.0094     0.2520    26.9
+
+salvo em /Users/ricardo/Documents/FACULDADE/2026.2/Deep Learning/projeto/results/03_confronto/confronto_it8000_n16.json
