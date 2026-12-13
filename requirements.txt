@@ -1,0 +1,16 @@
+torch>=2.0
+torchvision
+numpy>=1.24
+matplotlib>=3.8
+
+# breaching: instalar a partir do repositório dos autores (ver README)
+hydra-core>=1.1
+scipy
+lpips
+
+# sem estes o breaching devolve SSIM NaN; o pytorch_wavelets ainda usa pkg_resources
+pytorch_wavelets
+PyWavelets
+setuptools<81
+
+certifi
