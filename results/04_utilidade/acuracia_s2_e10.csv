@@ -1,0 +1,71 @@
+seed,config,leitura,norm,parametros,pixels_expostos,extensao,epoca,perda_treino,acuracia_teste,segundos
+2,"L8 ponto, sem norm.",point,none,16858,289,17,1,2.0888,0.2328,44.0
+2,"L8 ponto, sem norm.",point,none,16858,289,17,2,1.8636,0.3001,30.1
+2,"L8 ponto, sem norm.",point,none,16858,289,17,3,1.745,0.3596,28.0
+2,"L8 ponto, sem norm.",point,none,16858,289,17,4,1.6842,0.3719,28.1
+2,"L8 ponto, sem norm.",point,none,16858,289,17,5,1.6516,0.365,27.6
+2,"L8 ponto, sem norm.",point,none,16858,289,17,6,1.6241,0.3977,26.6
+2,"L8 ponto, sem norm.",point,none,16858,289,17,7,1.5972,0.4067,27.1
+2,"L8 ponto, sem norm.",point,none,16858,289,17,8,1.5777,0.4197,26.4
+2,"L8 ponto, sem norm.",point,none,16858,289,17,9,1.5491,0.4253,26.9
+2,"L8 ponto, sem norm.",point,none,16858,289,17,10,1.5282,0.4263,27.4
+2,"L8 ponto, BatchNorm",point,batch,17114,289,17,1,1.936,0.3369,36.5
+2,"L8 ponto, BatchNorm",point,batch,17114,289,17,2,1.6425,0.417,34.7
+2,"L8 ponto, BatchNorm",point,batch,17114,289,17,3,1.5187,0.4475,35.4
+2,"L8 ponto, BatchNorm",point,batch,17114,289,17,4,1.447,0.4606,35.0
+2,"L8 ponto, BatchNorm",point,batch,17114,289,17,5,1.3888,0.4788,37.8
+2,"L8 ponto, BatchNorm",point,batch,17114,289,17,6,1.346,0.4775,35.8
+2,"L8 ponto, BatchNorm",point,batch,17114,289,17,7,1.3126,0.5057,39.7
+2,"L8 ponto, BatchNorm",point,batch,17114,289,17,8,1.2883,0.5159,37.7
+2,"L8 ponto, BatchNorm",point,batch,17114,289,17,9,1.2611,0.5209,40.1
+2,"L8 ponto, BatchNorm",point,batch,17114,289,17,10,1.2425,0.5054,40.4
+2,"L8 ponto, norm. canais",point,layer_c,17114,289,17,1,2.0704,0.2757,101.3
+2,"L8 ponto, norm. canais",point,layer_c,17114,289,17,2,1.835,0.3415,95.8
+2,"L8 ponto, norm. canais",point,layer_c,17114,289,17,3,1.7009,0.4046,95.4
+2,"L8 ponto, norm. canais",point,layer_c,17114,289,17,4,1.6162,0.3939,94.9
+2,"L8 ponto, norm. canais",point,layer_c,17114,289,17,5,1.557,0.4377,90.2
+2,"L8 ponto, norm. canais",point,layer_c,17114,289,17,6,1.5119,0.449,87.5
+2,"L8 ponto, norm. canais",point,layer_c,17114,289,17,7,1.4642,0.4704,82.3
+2,"L8 ponto, norm. canais",point,layer_c,17114,289,17,8,1.4361,0.4584,79.2
+2,"L8 ponto, norm. canais",point,layer_c,17114,289,17,9,1.4116,0.4864,80.0
+2,"L8 ponto, norm. canais",point,layer_c,17114,289,17,10,1.3864,0.4876,75.6
+2,L8 media global,gap,none,16858,1024,32,1,2.0171,0.2325,25.9
+2,L8 media global,gap,none,16858,1024,32,2,1.79,0.347,24.0
+2,L8 media global,gap,none,16858,1024,32,3,1.6786,0.3765,19.4
+2,L8 media global,gap,none,16858,1024,32,4,1.6076,0.4237,17.5
+2,L8 media global,gap,none,16858,1024,32,5,1.5448,0.4602,17.0
+2,L8 media global,gap,none,16858,1024,32,6,1.4806,0.4692,18.0
+2,L8 media global,gap,none,16858,1024,32,7,1.4141,0.4989,17.2
+2,L8 media global,gap,none,16858,1024,32,8,1.3696,0.5215,17.7
+2,L8 media global,gap,none,16858,1024,32,9,1.3315,0.5195,16.7
+2,L8 media global,gap,none,16858,1024,32,10,1.2852,0.5293,16.1
+2,"L4 ponto, d=1",point,none,7578,81,9,1,2.1059,0.2548,8.2
+2,"L4 ponto, d=1",point,none,7578,81,9,2,1.9575,0.2763,8.5
+2,"L4 ponto, d=1",point,none,7578,81,9,3,1.892,0.3006,8.4
+2,"L4 ponto, d=1",point,none,7578,81,9,4,1.8521,0.3135,8.2
+2,"L4 ponto, d=1",point,none,7578,81,9,5,1.8269,0.325,8.1
+2,"L4 ponto, d=1",point,none,7578,81,9,6,1.8064,0.3308,8.3
+2,"L4 ponto, d=1",point,none,7578,81,9,7,1.7857,0.3424,8.1
+2,"L4 ponto, d=1",point,none,7578,81,9,8,1.7667,0.3529,8.3
+2,"L4 ponto, d=1",point,none,7578,81,9,9,1.751,0.3588,8.5
+2,"L4 ponto, d=1",point,none,7578,81,9,10,1.7354,0.3608,8.7
+2,"L4 ponto, d=2",point,none,7578,81,17,1,1.991,0.3222,9.2
+2,"L4 ponto, d=2",point,none,7578,81,17,2,1.7662,0.3648,8.8
+2,"L4 ponto, d=2",point,none,7578,81,17,3,1.6873,0.3909,8.6
+2,"L4 ponto, d=2",point,none,7578,81,17,4,1.6326,0.408,8.5
+2,"L4 ponto, d=2",point,none,7578,81,17,5,1.5935,0.4115,8.6
+2,"L4 ponto, d=2",point,none,7578,81,17,6,1.5607,0.4277,9.0
+2,"L4 ponto, d=2",point,none,7578,81,17,7,1.5322,0.4413,8.5
+2,"L4 ponto, d=2",point,none,7578,81,17,8,1.5062,0.4451,8.3
+2,"L4 ponto, d=2",point,none,7578,81,17,9,1.486,0.4576,8.5
+2,"L4 ponto, d=2",point,none,7578,81,17,10,1.4692,0.4683,8.5
+2,"L4 ponto, d=4",point,none,7578,64,29,1,1.913,0.359,8.9
+2,"L4 ponto, d=4",point,none,7578,64,29,2,1.6747,0.4078,8.4
+2,"L4 ponto, d=4",point,none,7578,64,29,3,1.5895,0.4413,8.7
+2,"L4 ponto, d=4",point,none,7578,64,29,4,1.5378,0.4493,8.4
+2,"L4 ponto, d=4",point,none,7578,64,29,5,1.5045,0.4493,8.5
+2,"L4 ponto, d=4",point,none,7578,64,29,6,1.4761,0.4498,8.4
+2,"L4 ponto, d=4",point,none,7578,64,29,7,1.4507,0.4754,8.5
+2,"L4 ponto, d=4",point,none,7578,64,29,8,1.4324,0.4832,8.4
+2,"L4 ponto, d=4",point,none,7578,64,29,9,1.4129,0.4898,8.0
+2,"L4 ponto, d=4",point,none,7578,64,29,10,1.3959,0.497,8.3

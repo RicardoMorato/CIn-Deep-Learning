@@ -1,0 +1,71 @@
+     L8 ponto, sem norm. epoca 1: acuracia 0.2542
+     L8 ponto, sem norm. epoca 2: acuracia 0.3301
+     L8 ponto, sem norm. epoca 3: acuracia 0.3534
+     L8 ponto, sem norm. epoca 4: acuracia 0.3923
+     L8 ponto, sem norm. epoca 5: acuracia 0.4271
+     L8 ponto, sem norm. epoca 6: acuracia 0.4425
+     L8 ponto, sem norm. epoca 7: acuracia 0.4542
+     L8 ponto, sem norm. epoca 8: acuracia 0.4584
+     L8 ponto, sem norm. epoca 9: acuracia 0.4571
+     L8 ponto, sem norm. epoca 10: acuracia 0.4677
+     L8 ponto, BatchNorm epoca 1: acuracia 0.3717
+     L8 ponto, BatchNorm epoca 2: acuracia 0.4077
+     L8 ponto, BatchNorm epoca 3: acuracia 0.4441
+     L8 ponto, BatchNorm epoca 4: acuracia 0.4687
+     L8 ponto, BatchNorm epoca 5: acuracia 0.4735
+     L8 ponto, BatchNorm epoca 6: acuracia 0.4860
+     L8 ponto, BatchNorm epoca 7: acuracia 0.5024
+     L8 ponto, BatchNorm epoca 8: acuracia 0.5058
+     L8 ponto, BatchNorm epoca 9: acuracia 0.5078
+     L8 ponto, BatchNorm epoca 10: acuracia 0.5107
+  L8 ponto, norm. canais epoca 1: acuracia 0.2666
+  L8 ponto, norm. canais epoca 2: acuracia 0.3454
+  L8 ponto, norm. canais epoca 3: acuracia 0.3755
+  L8 ponto, norm. canais epoca 4: acuracia 0.4207
+  L8 ponto, norm. canais epoca 5: acuracia 0.4433
+  L8 ponto, norm. canais epoca 6: acuracia 0.4367
+  L8 ponto, norm. canais epoca 7: acuracia 0.4672
+  L8 ponto, norm. canais epoca 8: acuracia 0.4711
+  L8 ponto, norm. canais epoca 9: acuracia 0.4469
+  L8 ponto, norm. canais epoca 10: acuracia 0.4845
+         L8 media global epoca 1: acuracia 0.2953
+         L8 media global epoca 2: acuracia 0.3726
+         L8 media global epoca 3: acuracia 0.4105
+         L8 media global epoca 4: acuracia 0.4263
+         L8 media global epoca 5: acuracia 0.4489
+         L8 media global epoca 6: acuracia 0.4734
+         L8 media global epoca 7: acuracia 0.4867
+         L8 media global epoca 8: acuracia 0.4766
+         L8 media global epoca 9: acuracia 0.5004
+         L8 media global epoca 10: acuracia 0.5218
+           L4 ponto, d=1 epoca 1: acuracia 0.2437
+           L4 ponto, d=1 epoca 2: acuracia 0.2885
+           L4 ponto, d=1 epoca 3: acuracia 0.3057
+           L4 ponto, d=1 epoca 4: acuracia 0.3202
+           L4 ponto, d=1 epoca 5: acuracia 0.3307
+           L4 ponto, d=1 epoca 6: acuracia 0.3372
+           L4 ponto, d=1 epoca 7: acuracia 0.3449
+           L4 ponto, d=1 epoca 8: acuracia 0.3522
+           L4 ponto, d=1 epoca 9: acuracia 0.3606
+           L4 ponto, d=1 epoca 10: acuracia 0.3625
+           L4 ponto, d=2 epoca 1: acuracia 0.3181
+           L4 ponto, d=2 epoca 2: acuracia 0.3730
+           L4 ponto, d=2 epoca 3: acuracia 0.4030
+           L4 ponto, d=2 epoca 4: acuracia 0.4196
+           L4 ponto, d=2 epoca 5: acuracia 0.4286
+           L4 ponto, d=2 epoca 6: acuracia 0.4328
+           L4 ponto, d=2 epoca 7: acuracia 0.4404
+           L4 ponto, d=2 epoca 8: acuracia 0.4488
+           L4 ponto, d=2 epoca 9: acuracia 0.4547
+           L4 ponto, d=2 epoca 10: acuracia 0.4565
+           L4 ponto, d=4 epoca 1: acuracia 0.3625
+           L4 ponto, d=4 epoca 2: acuracia 0.4096
+           L4 ponto, d=4 epoca 3: acuracia 0.4428
+           L4 ponto, d=4 epoca 4: acuracia 0.4527
+           L4 ponto, d=4 epoca 5: acuracia 0.4641
+           L4 ponto, d=4 epoca 6: acuracia 0.4821
+           L4 ponto, d=4 epoca 7: acuracia 0.4888
+           L4 ponto, d=4 epoca 8: acuracia 0.4929
+           L4 ponto, d=4 epoca 9: acuracia 0.5037
+           L4 ponto, d=4 epoca 10: acuracia 0.4996
+salvo em /Users/ricardo/Documents/FACULDADE/2026.2/Deep Learning/projeto/results/04_utilidade/acuracia_s0_e10.csv

@@ -1,0 +1,43 @@
+d=1 tv=0.0 pronto
+d=1 tv=0.2 pronto
+d=2 tv=0.0 pronto
+d=2 tv=0.2 pronto
+d=4 tv=0.0 pronto
+d=4 tv=0.2 pronto
+salvo em /Users/ricardo/Documents/FACULDADE/2026.2/Deep Learning/projeto/results/03_confronto/qualitativo.npz
+     L8 ponto, sem norm. epoca 1: acuracia 0.2436
+     L8 ponto, sem norm. epoca 2: acuracia 0.2894
+     L8 ponto, sem norm. epoca 3: acuracia 0.3440
+     L8 ponto, sem norm. epoca 4: acuracia 0.3844
+     L8 ponto, sem norm. epoca 5: acuracia 0.4055
+     L8 ponto, BatchNorm epoca 1: acuracia 0.3713
+     L8 ponto, BatchNorm epoca 2: acuracia 0.4152
+     L8 ponto, BatchNorm epoca 3: acuracia 0.4551
+     L8 ponto, BatchNorm epoca 4: acuracia 0.4723
+     L8 ponto, BatchNorm epoca 5: acuracia 0.4808
+  L8 ponto, norm. canais epoca 1: acuracia 0.2521
+  L8 ponto, norm. canais epoca 2: acuracia 0.3205
+  L8 ponto, norm. canais epoca 3: acuracia 0.3692
+  L8 ponto, norm. canais epoca 4: acuracia 0.4158
+  L8 ponto, norm. canais epoca 5: acuracia 0.4294
+         L8 media global epoca 1: acuracia 0.2955
+         L8 media global epoca 2: acuracia 0.3660
+         L8 media global epoca 3: acuracia 0.4160
+         L8 media global epoca 4: acuracia 0.4366
+         L8 media global epoca 5: acuracia 0.4633
+           L4 ponto, d=1 epoca 1: acuracia 0.2414
+           L4 ponto, d=1 epoca 2: acuracia 0.2849
+           L4 ponto, d=1 epoca 3: acuracia 0.3105
+           L4 ponto, d=1 epoca 4: acuracia 0.3215
+           L4 ponto, d=1 epoca 5: acuracia 0.3340
+           L4 ponto, d=2 epoca 1: acuracia 0.3171
+           L4 ponto, d=2 epoca 2: acuracia 0.3740
+           L4 ponto, d=2 epoca 3: acuracia 0.4017
+           L4 ponto, d=2 epoca 4: acuracia 0.4191
+           L4 ponto, d=2 epoca 5: acuracia 0.4273
+           L4 ponto, d=4 epoca 1: acuracia 0.3652
+           L4 ponto, d=4 epoca 2: acuracia 0.4084
+           L4 ponto, d=4 epoca 3: acuracia 0.4435
+           L4 ponto, d=4 epoca 4: acuracia 0.4534
+           L4 ponto, d=4 epoca 5: acuracia 0.4612
+salvo em /Users/ricardo/Documents/FACULDADE/2026.2/Deep Learning/projeto/results/04_utilidade/acuracia.csv
